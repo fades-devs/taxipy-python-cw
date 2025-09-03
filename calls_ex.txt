@@ -1,0 +1,20 @@
+LIST OF CURRENT CUSTOMER CALLS:
+
+******** CALL 1 ********
+Customer Name > Sandy Loan
+Pickup Address > 123 Street Road
+Destination > 75 Union Street
+Call Time > 2025-03-28 15:32:14
+~
+******** CALL 2 ********
+Customer Name > Blake Jackson
+Pickup Address > 90 Law Road
+Destination > 66 Alpha Avenue
+Call Time > 2025-03-28 16:03:29
+~
+******** CALL 3 ********
+Customer Name > Missy Sean
+Pickup Address > 90 Street
+Destination > Old Road
+Call Time > 2025-03-28 17:45:38
+~

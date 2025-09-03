@@ -1,0 +1,34 @@
+LIST OF REGISTERED TAXI DRIVERS:
+
+******** DRIVER 1 ********
+Name > John Smith
+License Code > SMITH803055AB9XY
+Phone > +44765689982
+Car Model > Honda Accord
+Car Plate > LD23 XYZ
+Status > Available
+~
+******** DRIVER 2 ********
+Name > Emily Brown
+License Code > BROWN912762CD8ZZ
+Phone > +448756790983
+Car Model > Dacia Logan
+Car Plate > AB73 PQR
+Status > Available
+~
+******** DRIVER 3 ********
+Name > David Lee
+License Code > LEE999807258EF1
+Phone > +44546890821
+Car Model > Skoda Octavia
+Car Plate > YY19 BCD
+Status > Available
+~
+******** DRIVER 4 ********
+Name > Michael Struck
+License Code > LEE43286HF588H5
+Phone > +4458748494
+Car Model > Kia Picanto
+Car Plate > AC66 WSD
+Status > Available
+~
